@@ -17,6 +17,14 @@
 * Coaches will have a dashboard where they will be able to navigate to their team's survey data
 * Coaches will have a dashboard where they will be able to edit their team data
 
+## Production Readme
+
+
+## Bonus
+* Swimmers will be able to post questions on the team feed
+* Coaches will be able to post answers to questions, videos, and images to the feed for all of their swimmers to see
+
+
 ## Goal Setting
 * Swimmers will be able to set goals for their season for their coaches to see 
 * Swimmers will be able to edit and update their goals 
